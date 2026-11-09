@@ -46,13 +46,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TradPlusAds",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM/releases/download/15.17.0/TradPlusAds-15.17.0.xcframework.zip",
-            checksum: "58f23ea769bc8dcd4c9d4ca827aed18a7d6c88baccb59841e8b3bf0334067220"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM/releases/download/15.18.0/TradPlusAds-15.18.0.xcframework.zip",
+            checksum: "d25ee4806a1027dec9300aded6369617ab3bfe7ffe41576576ef7f245c396e42"
         ),
         .binaryTarget(
             name: "TPCrossAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM/releases/download/15.17.0/TPCrossAdapter-15.17.0.xcframework.zip",
-            checksum: "5c5ac35c09954bd51180db265b76fe4916099bd824b6454912e6c9bd6c76d7ef"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM/releases/download/15.18.0/TPCrossAdapter-15.18.0.xcframework.zip",
+            checksum: "ac92abf60be71115dbde5a55c7d02900a586922cf876d2c95dd4db92e82936ea"
         ),
     ]
 )
