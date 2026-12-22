@@ -13,10 +13,10 @@ https://github.com/tradplus/TradPlusAdSDK-SPM.git
 Or add it to `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git", exact: "15.20.0")
+.package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git", exact: "15.20.1")
 ```
 
-Recommended dependency rule in Xcode: **Exact Version** `15.20.0`.
+Recommended dependency rule in Xcode: **Exact Version** `15.20.1`.
 
 ## Contents
 
@@ -48,6 +48,6 @@ For CocoaPods integration, see [tradplus-ios-demo](https://github.com/tradplus/t
 
 - **Required:** add `$(inherited) -ObjC` to the app target's `Other Linker Flags` for both Debug and Release configurations.
 - Adapter classes are discovered by name at runtime. Without `-ObjC`, the app may build successfully while adapter classes are omitted from the executable.
-- Release `15.20.0` binary assets:
-  - `TradPlusAds-15.20.0.xcframework.zip`
-  - `TPCrossAdapter-15.20.0.xcframework.zip`
+- Release `15.20.1` binary assets:
+  - `TradPlusAds-15.20.1.xcframework.zip`
+  - `TPCrossAdapter-15.20.1.xcframework.zip`
